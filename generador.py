@@ -1,5 +1,7 @@
 import random
 import string
+# UNIDAD 4 - LAMBDA
+es_valida = lambda largo: 4 <= largo <= 32
 
 def generar_contrasena(largo, usar_mayus, usar_numeros, usar_simbolos):
     caracteres = string.ascii_lowercase
@@ -9,11 +11,10 @@ def generar_contrasena(largo, usar_mayus, usar_numeros, usar_simbolos):
         caracteres += string.digits
     if usar_simbolos:
         caracteres += "!@#$%&*"
-    contrasena = ""
- # TEMA 5 - REPETITIVA FOR: Repite segun el largo para armar la contrasena
-    for _ in range(largo):
-        contrasena += random.choice(caracteres)
-    return contrasena
+      # UNIDAD 4 - PROGRAMACION FUNCIONAL: Comprension de listas
+        contrasena = "".join([random.choice(caracteres) for _ in range(largo)])
+
+        return contrasena
 
 def evaluar_fuerza(contrasena):
     puntaje = 0
@@ -75,4 +76,4 @@ def main():
             print("Opcion no valida")
 
 if __name__ == "__main__":
-    main()----
+    main()
