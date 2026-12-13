@@ -20,7 +20,7 @@ Cuando lo ejecutas, tú puedes:
 7. Y con el menú puedes generar otra o salir cuando quieras.
 
 ## ¿Qué aprendí en cada unidad?
-- Unidad 1: A usar variables y a pedir datos al usuario.
+- Unidad 1: A usar variables y  a pedir datos al usuario.
 - Unidad 2: A usar if y while para validar la longitud.
 - Unidad 3: A usar funciones y a guardar en archivos.
 - Unidad 4: A usar programación funcional, como lambda y comprensión de listas, para que el código quede más corto.
@@ -28,6 +28,6 @@ Cuando lo ejecutas, tú puedes:
 ## ¿Cómo se usa?
 1. Abres el archivo generador.py
 2. Eliges la opción 1
-3. Respondes s o n a las preguntas
+3. Respondes (S) o (N) a las preguntas
 4. Pones la longitud, por ejemplo 12
 5. Listo, copias tu clave nueva.
