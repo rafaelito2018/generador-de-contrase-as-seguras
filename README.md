@@ -31,3 +31,29 @@ Cuando lo ejecutas, tú puedes:
 3. Respondes (S) o (N) a las preguntas
 4. Pones la longitud, por ejemplo 12
 5. Listo, copias tu clave nueva.
+
+   ## Estructura de Programación Usada
+
+Mi programa está dividido en 6 partes:
+
+### 1. Variables (Unidad 1)
+Guardo las letras, números y símbolos que se van a usar para crear la contraseña.
+
+### 2. Menú con while (Unidad 2)
+El programa muestra un menú y no se cierra hasta que el usuario elige Salir.
+
+### 3. Validación con if / else (Unidad 2)
+Si la longitud es menor a 4 o mayor a 32, muestra Error y vuelve a pedir el número.
+
+### 4. Funciones (Unidad 3)
+- generar_contrasena(): Crea la contraseña al azar.
+- guardar_contrasena(): Guarda la contraseña en el archivo.
+- evaluar_fuerza(): Dice si es Débil, Media o Fuerte.
+
+### 5. Guardar en Archivo (Unidad 3)
+La contraseña se guarda en el archivo contrasenas.txt para no perderla.
+
+### 6. Programación Funcional (Unidad 4)
+Uso comprensión de listas y lambda para que el código quede más corto:
+contrasena = "".join([random.choice(caracteres) for _ in range(longitud)])
+evaluar = lambda clave: "Fuerte" if len(clave) >= 12 else "Débil"
